@@ -1,1 +1,0 @@
-# Hand_Gesture_Snake_Game
