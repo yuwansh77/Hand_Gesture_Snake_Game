@@ -1,4 +1,5 @@
 🐍 Hand Gesture Controlled Snake Game
+
 📌 About the Project
 
 This project is a Snake Game controlled using hand gestures instead of a keyboard.
@@ -32,6 +33,7 @@ requirements.txt → Required libraries
 
 ▶ How to Run
 pip install -r requirements.txt
+
 python main.py
 
 🎮 How to Play
@@ -42,3 +44,4 @@ Eat food to increase score and avoid collisions.
 ✅ Conclusion
 
 This project demonstrates the use of computer vision and hand gesture recognition as an alternative input method.
+
